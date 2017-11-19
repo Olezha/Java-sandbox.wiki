@@ -1,0 +1,2 @@
+- Markdown 
+- REST, Hypermedia, HATEOAS
