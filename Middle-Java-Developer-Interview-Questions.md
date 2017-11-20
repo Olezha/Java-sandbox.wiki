@@ -19,13 +19,13 @@
     Map?
     ```
     - ArrayList VS LinkedList
-    - HashMap VS TreeMap, HotSpot JVM Set
+    - HashMap VS TreeMap, Hotspot JVM Set
     - Написвть поиск по красно-черному дереву
     - Другие коллекции
     - final Map()
     - Map key null, same key
 - equals & hashcode
-    - Default implementations in HotSpot Object
+    - Default implementations in Hotspot Object, `jvm -XX:hashCode=n (n = 0 .. 5)`
     - Зачем эти методы, какие ограничения
 - Exceptions
     ```
@@ -39,6 +39,7 @@
         └── RuntimeException
             └── NullPointerException
     ```
+    - try-finally, try-with-resources
 - Multithreading
     - Варианты языковых конструкций, проблемы
     - Spring
