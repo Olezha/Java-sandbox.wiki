@@ -1,3 +1,73 @@
-- Markdown 
+- Написать программку, которая принимает строку и возвращает эту строку в инвертированном виде
+    - Immutable
+    - Строковый пул
+- GC, memory
+- Тип данных для денег, в чем проблема
+- Collections API
+    ```
+    Iterable
+    └── Collection
+        ├── List
+        |   ├── ArrayList
+        |   ├── LinkedList
+        |   └── CopyOnWriteArrayList
+        ├── Set
+        |   ├── HashSet
+        |   └── TreeSet
+        └── Queue
+            └── ArrayDeque
+    Map?
+    ```
+    - ArrayList VS LinkedList
+    - HashMap VS TreeMap, HotSpot JVM Set
+    - Написвть поиск по красно-черному дереву
+    - Другие коллекции
+    - final Map()
+    - Map key null, same key
+- equals & hashcode
+    - Default implementations in HotSpot Object
+    - Зачем эти методы, какие ограничения
+- Exceptions
+    ```
+    Throwable
+    ├── Error
+    |   ├── OutOfMemoryError
+    |   └── IOError
+    └── Exception
+        ├── IOException
+        |   └── FileNotFoundException
+        └── RuntimeException
+            └── NullPointerException
+    ```
+- Multithreading
+    - Варианты языковых конструкций, проблемы
+    - Spring
+
+***
+
+- написать самый простой синглтон
+
+***
+
+- Frontend
+
+***
+
+- Markdown
+- Continuous Integration
+- Как сделать, чтоб в разных окружениях проект запустился с разными настройками
+
+***
+
+- SOAP, wsdl, xsd
 - REST, Hypermedia, HATEOAS
+- https
+
+***
+
 - JMS
+- Микросервисная архитектура
+
+***
+
+- SQL: select * from TableA A left join TableB B on A.key = B.key where B.key is null 
