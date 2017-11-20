@@ -71,4 +71,6 @@
 
 ***
 
-- SQL: select * from TableA A left join TableB B on A.key = B.key where B.key is null 
+- SQL: select * from TableA A left join TableB B on A.key = B.key where B.key is null
+- Hibernate : Setting the parameters for multi-variable search `null values are ignored, so anything that is null will not be included in generated SQL`
+- Spring Data: How to add custom method
