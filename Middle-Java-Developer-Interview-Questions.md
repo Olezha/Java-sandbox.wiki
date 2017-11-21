@@ -20,7 +20,7 @@
     ```
     - ArrayList VS LinkedList
     - HashMap VS TreeMap, Hotspot JVM Set
-    - Написвть поиск по красно-черному дереву
+    - Написать поиск по красно-черному дереву
     - Другие коллекции
     - final Map()
     - Map key null, same key
