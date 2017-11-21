@@ -42,7 +42,7 @@
     - try-finally, try-with-resources
 - Multithreading
     - Варианты языковых конструкций, проблемы
-    - Spring
+    - в Spring
 - Дженерики
     ```
     public class B {
@@ -74,6 +74,7 @@
 - Markdown
 - Continuous Integration
 - Как сделать, чтоб в разных окружениях проект запустился с разными настройками
+- Что такое Spring Boot, зачем
 
 ***
 
