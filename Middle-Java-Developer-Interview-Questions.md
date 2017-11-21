@@ -68,6 +68,9 @@
 ***
 
 - Frontend
+    - какие технологии для чего предназначены
+    - сколько колонок у bootstrap, как сделать верстку в 5 колонок
+    - как устроен frontend проект, ну тот, что не backend
 
 ***
 
@@ -75,12 +78,15 @@
 - Continuous Integration
 - Как сделать, чтоб в разных окружениях проект запустился с разными настройками
 - Что такое Spring Boot, зачем
+- Как работает Spring Security
 
 ***
 
-- SOAP, wsdl, xsd, xslt
+- SOAP, wsdl, xsd, xslt, XPath
 - REST, Hypermedia, HATEOAS
+- В чем различае json от сериализации
 - как сделать https
+- dns load balancing
 
 ***
 
