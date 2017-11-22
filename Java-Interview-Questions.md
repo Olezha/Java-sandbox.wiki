@@ -84,6 +84,8 @@
 
 ***
 
+- http методы, коды ответа, заголовки
+- что такое куки и сессии
 - SOAP, wsdl, xsd, xslt, XPath
 - REST, Hypermedia, HATEOAS
 - В чем различае json от сериализации
