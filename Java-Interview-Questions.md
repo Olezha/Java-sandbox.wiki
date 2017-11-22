@@ -77,6 +77,9 @@
 
 - Markdown
 - Continuous Integration
+
+***
+
 - Как сделать, чтоб в разных окружениях проект запустился с разными настройками
 - Что такое Spring Boot, зачем
 - Как работает Spring Security
