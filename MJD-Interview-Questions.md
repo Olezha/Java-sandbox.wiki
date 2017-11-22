@@ -1,3 +1,4 @@
+- ООП: что такое полиморфизм, почему запрещено множественное наследование
 - Написать программку, которая принимает строку и возвращает эту строку в инвертированном виде
     - Immutable
     - Строковый пул
@@ -5,18 +6,18 @@
 - Тип данных для денег, в чем проблема
 - Collections API
     ```
-    Iterable
-    └── Collection
-        ├── List
-        |   ├── ArrayList
-        |   ├── LinkedList
-        |   └── CopyOnWriteArrayList
-        ├── Set
-        |   ├── HashSet
-        |   └── TreeSet
-        └── Queue
-            └── ArrayDeque
-    Map?
+    ├── Iterable
+    |   └── Collection
+    |       ├── List
+    |       |   ├── ArrayList
+    |       |   ├── LinkedList
+    |       |   └── CopyOnWriteArrayList
+    |       ├── Set
+    |       |   ├── HashSet
+    |       |   └── TreeSet
+    |       └── Queue
+    |           └── ArrayDeque
+    └────────── Map
     ```
     - ArrayList VS LinkedList
     - HashMap VS TreeMap, Hotspot JVM Set
