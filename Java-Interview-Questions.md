@@ -1,5 +1,6 @@
 - расскажите мне про inner, nested классы
 - spring boot jar at production
+- nginx - angular2 - java
 - microservices связывание entities
 - microservices security
 
