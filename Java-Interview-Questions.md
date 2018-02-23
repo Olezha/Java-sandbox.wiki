@@ -114,3 +114,9 @@
     * `SQL: select * from TableA A left join TableB B on A.key = B.key where B.key is null`
 - Hibernate : Setting the parameters for multi-variable search `just set all the parameter values to your example object(s) (null values are ignored, so anything that is null will not be included in generated SQL)`
 - Spring Data: How to add custom method
+
+***
+
+- Написать equals
+- Программка поиска по дереву
+- Написать строку наоборот
