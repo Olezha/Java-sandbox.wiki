@@ -114,6 +114,12 @@
     * `SQL: select * from TableA A left join TableB B on A.key = B.key where B.key is null`
 - all members who have recommended another member
     * `SQL: select m1.firstname, m1.surname from cd.members m1 inner join cd.members m2 on m1.memid = m2.recommendedby group by m1.memid`
+- We want to alter the price of the second tennis court so that it costs 10% more than the first one.
+    * `update cd.facilities
+set membercost = cd.facilities.membercost * 1.1,
+guestcost = cd.facilities.guestcost * 1.1
+where facid = 1`
+
 - Hibernate : Setting the parameters for multi-variable search `just set all the parameter values to your example object(s) (null values are ignored, so anything that is null will not be included in generated SQL)`
 - Spring Data: How to add custom method
 
