@@ -1,0 +1,3 @@
+- bin/remove_cronjob.sh - убрать автозапуск
+- ./run.sh - запуск, остановка, запуск с удержанием консоли
+- https://www.mail-archive.com/devl@freenetproject.org/
