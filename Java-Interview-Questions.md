@@ -1,16 +1,4 @@
-- assert comment != null;
-
-***
-
-- расскажите мне про inner, nested классы
-- spring boot jar at production
-- nginx - angular2 - java
-- microservices связывание entities
-- microservices security
-
-***
-
-- ООП: что такое полиморфизм, почему запрещено множественное наследование
+- ООП: что такое полиморфизм, почему запрещено множественное наследование (Diamond inheritance problem)
 - Написать программку, которая принимает строку и возвращает эту строку в инвертированном виде
     - Immutable
     - Строковый пул
@@ -50,7 +38,8 @@
         ├── IOException
         |   └── FileNotFoundException
         └── RuntimeException
-            └── NullPointerException
+        |   └── NullPointerException
+        └── InterruptedException
     ```
     - try-finally, try-with-resources
 - Multithreading
@@ -132,4 +121,3 @@ where facid = 1`
 - Написать equals
 - Программка поиска по дереву
 - Написать строку наоборот
-- Diamond inheritance problem
