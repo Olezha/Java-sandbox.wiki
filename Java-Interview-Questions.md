@@ -1,5 +1,5 @@
 - ООП: что такое полиморфизм, почему запрещено множественное наследование (Diamond inheritance problem)
-- Написать программку, которая принимает строку и возвращает эту строку в инвертированном виде
+- Написать программку, которая принимает строку и возвращает эту строку в инвертированном виде [codeshare.io](codeshare.io)
     - Immutable
     - Строковый пул
 - GC, memory
@@ -20,6 +20,7 @@
     └────────── Map
     ```
     - ArrayList VS LinkedList
+        - ArrayList capacity, loadfactor
     - HashMap VS TreeMap, Hotspot JVM Set
     - Написать поиск по красно-черному дереву
     - Другие коллекции
@@ -30,7 +31,7 @@
     - Зачем эти методы, какие ограничения
 - Exceptions
     ```
-    Throwable
+    Throwable - is this a class or interface
     ├── Error
     |   ├── OutOfMemoryError
     |   └── IOError
@@ -45,6 +46,7 @@
 - Multithreading
     - Варианты языковых конструкций, проблемы
     - в Spring
+    - какие методы для управления работы потоков (wait, notify[All]; waitSet and blockeadSet)
 - Дженерики
     ```
     public class B {
@@ -103,6 +105,8 @@
 
 ***
 
+- какие типы join
+- groupBy
 - user - purchase - product
     * `SQL: select * from TableA A left join TableB B on A.key = B.key where B.key is null`
 - all members who have recommended another member
