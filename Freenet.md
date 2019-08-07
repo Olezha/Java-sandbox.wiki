@@ -16,3 +16,8 @@ make
 - Запуск в debug mode:
   - fred - указать в ide work dir ту где установлен Freenet и пуститься с freenet/node/NodeStarter.java#main(String[])
   - plugin - собрать плагин в jar, скопировать в папку src плагина папку fred/src и пуститься с NodeStarter. После этого установить плагин из собранного jar и тогда станут доступны брейкпоинты в плагине
+
+### Papers
+2017 [Statistical Detection of Downloaders in Freenet](http://ceur-ws.org/Vol-1873/IWPE17_paper_12.pdf)
+
+2013 [Black Ice: The Law Enforcement Freenet](https://retro64xyz.gitlab.io/assets/pdf/blackice_project.pdf)
