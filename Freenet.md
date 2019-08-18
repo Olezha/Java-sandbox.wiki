@@ -7,6 +7,8 @@
 wget 'https://github.com/freenet/fred/releases/download/build01484/new_installer_offline_1484.jar' -O freenet_installer.jar
 java -jar freenet_installer.jar -console
 Q: Select target path. Type: Freenet
+
+sudo apt install lynx
 ```
 
 ### FMS from sources
