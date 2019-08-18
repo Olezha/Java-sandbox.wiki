@@ -2,6 +2,13 @@
 - bin/remove_cronjob.sh - убрать автозапуск
 - ./run.sh - запуск, остановка, запуск с удержанием консоли
 
+### Install Freenet
+```
+wget 'https://github.com/freenet/fred/releases/download/build01484/new_installer_offline_1484.jar' -O freenet_installer.jar
+java -jar freenet_installer.jar -console
+Q: Select target path. Type: Freenet
+```
+
 ### FMS from sources
 ```
 sudo apt-get install cmake
