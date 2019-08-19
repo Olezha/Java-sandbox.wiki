@@ -15,6 +15,7 @@ sudo apt install lynx
 ```
 sudo apt-get install cmake
 sudo apt-get install libpoco-dev
+sudo apt-get install build-essential
 cmake -D I_HAVE_READ_THE_README=ON .
 make
 ./fms
