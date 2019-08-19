@@ -11,6 +11,15 @@ Q: Select target path. Type: Freenet
 sudo apt install lynx
 ```
 
+### Open Freenet for local net
+```
+vi freenet.ini
+
+fproxy.allowedHosts=*
+fproxy.bindTo=0.0.0.0
+fproxy.allowedHostsFullAccess=*
+```
+
 ### FMS from sources
 ```
 sudo apt-get install cmake
