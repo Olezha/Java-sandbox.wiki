@@ -30,6 +30,9 @@ make
 ./fms
 ```
 
+### Open FMS for local net
+Options > switch to Advanced mode > HTTP Server > HTTPAccessControl and HTTPAllowedHostHeader fields
+
 ### Dev
 - [Email news](https://www.mail-archive.com/devl@freenetproject.org/)
 - Запуск в debug mode:
