@@ -33,6 +33,8 @@ make
 ### Open FMS for local net
 Options > switch to Advanced mode > HTTP Server > HTTPAccessControl and HTTPAllowedHostHeader fields
 
+> Когда вносишь изменения в настройки есть вероятность потерять доступ к программке. Тут может быть полезным знание как поменять настройки без запуска fms. Так, настройки хранятся в БД. БД - SQLite, это файл fms.db3, нужен sqlite browser с помощью которого можно открыть базу данных, найти и поменять настройки (табличка tblOption).
+
 ### Dev
 - [Email news](https://www.mail-archive.com/devl@freenetproject.org/)
 - Запуск в debug mode:
