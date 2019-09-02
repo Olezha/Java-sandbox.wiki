@@ -43,3 +43,6 @@ Options > switch to Advanced mode > HTTP Server > HTTPAccessControl and HTTPAllo
 2017 [Statistical Detection of Downloaders in Freenet](http://ceur-ws.org/Vol-1873/IWPE17_paper_12.pdf)
 
 2013 [Black Ice: The Law Enforcement Freenet](https://retro64xyz.gitlab.io/assets/pdf/blackice_project.pdf)
+
+### Notes
+https://github.com/bdimych/freenet-re-downloader
