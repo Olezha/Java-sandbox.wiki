@@ -1,3 +1,10 @@
+### TODO
+- Видео установки Freenet и FMS. win/linux
+- Дока - wiki статьи
+  - манифест, data blocks 
+  - устройство Freemail, FMS (обновляемый контент)
+  - обзор структуры fred
+
 ### Install Freenet
 ```
 wget 'https://github.com/freenet/fred/releases/download/build01484/new_installer_offline_1484.jar' -O freenet_installer.jar
@@ -32,6 +39,9 @@ make
 Options > switch to Advanced mode > HTTP Server > HTTPAccessControl and HTTPAllowedHostHeader fields
 
 > Когда вносишь изменения в настройки есть вероятность потерять доступ к программке. Тут может быть полезным знание как поменять настройки без запуска fms. Так, настройки хранятся в БД. БД - SQLite, это файл fms.db3, нужен sqlite browser с помощью которого можно открыть базу данных, найти и поменять настройки (табличка tblOption).
+
+### FMS notes
+> FMS can run be set to use an alternate message base allowing for an entire forum system that no one has to know even exists.
 
 ### Dev
 - [Email news](https://www.mail-archive.com/devl@freenetproject.org/)
