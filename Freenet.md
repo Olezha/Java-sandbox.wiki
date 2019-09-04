@@ -1,9 +1,15 @@
 ### TODO
-- Видео установки Freenet и FMS. win/linux
 - Дока - wiki статьи
   - манифест, data blocks 
   - устройство Freemail, FMS (обновляемый контент)
-  - обзор структуры fred
+  - обзор структуры fred, [Diagram of most of the layers in Freenet](https://github.com/freenet/wiki/wiki/Development#layering-in-freenet)
+- Не доделали:
+  - Freemail: missing id in wot
+- Roadmap:
+  - Fix Library: `, we simply need somebody to run the spider on a fast machine to rebuild such an index.` **fast machine**
+  - Connect to FOAFs: `This could dramatically improve performance on darknet` plus Option to see friends of a friend большая хорошая задача
+  - Keepalive related stuff: я собираюсь закончить хранение топ блока в Keepalive в текущей итерации, но этот плагин один из очень важных, там еще много задач можно найти
+- Видео установки Freenet и FMS. win/linux
 
 ### Install Freenet
 ```
@@ -56,3 +62,7 @@ Options > switch to Advanced mode > HTTP Server > HTTPAccessControl and HTTPAllo
 
 ### Notes
 https://github.com/bdimych/freenet-re-downloader
+
+### Site
+- у меня не сработали сабмодули - просто скопировал папку в проект, заработало
+- для запуска нужно перейти в virtualenv
