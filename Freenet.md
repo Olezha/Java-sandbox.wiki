@@ -5,6 +5,8 @@
   - обзор структуры fred, [Diagram of most of the layers in Freenet](https://github.com/freenet/wiki/wiki/Development#layering-in-freenet)
 - Не доделали:
   - Freemail: missing id in wot
+- Когда решали проблему загрузки большого файла, помимо свободного места на диске всплыл вопрос большого использования оперативной памяти - вероятно, метаданные блоков записываются в память - разобраться и лимитировать использование памяти, записывать на диск
+- https://github.com/mgrube/Phage
 - Roadmap:
   - Fix Library: `, we simply need somebody to run the spider on a fast machine to rebuild such an index.` **fast machine**
   - Connect to FOAFs: `This could dramatically improve performance on darknet` plus Option to see friends of a friend большая хорошая задача
