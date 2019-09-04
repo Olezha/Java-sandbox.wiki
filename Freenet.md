@@ -49,7 +49,16 @@ Options > switch to Advanced mode > HTTP Server > HTTPAccessControl and HTTPAllo
 > Когда вносишь изменения в настройки есть вероятность потерять доступ к программке. Тут может быть полезным знание как поменять настройки без запуска fms. Так, настройки хранятся в БД. БД - SQLite, это файл fms.db3, нужен sqlite browser с помощью которого можно открыть базу данных, найти и поменять настройки (табличка tblOption).
 
 ### FMS notes
+
+##### Private forum
 > FMS can run be set to use an alternate message base allowing for an entire forum system that no one has to know even exists.
+
+> Options→Advanced→MessageBase  
+> If you want to be able to use normal FMS along with it then at least one will need to be standalone and in a separate directory and you'll have to change the NNTPListenPort and HTTPListenPort so they don't conflict.  
+> You'll also need to manually add other peoples' IDs as the seed IDs that come with FMS won't exist.
+
+> Is it easy to find such a private forum?  
+> Unless someone blabs about it in public it should be impossible to find.
 
 ### Dev
 - [Email news](https://www.mail-archive.com/devl@freenetproject.org/)
