@@ -8,7 +8,11 @@
 - Когда решали проблему загрузки большого файла, помимо свободного места на диске всплыл вопрос большого использования оперативной памяти - вероятно, метаданные блоков записываются в память - разобраться и лимитировать использование памяти, записывать на диск
 - https://github.com/mgrube/Phage
 - Roadmap:
-  - Fix Library: `, we simply need somebody to run the spider on a fast machine to rebuild such an index.` **fast machine**
+  - Fix Library (and Spider - FMS threadid=552):
+    - Scalability `At the beginning, the Spider plugin was spending most of it's time on crawling new freesites. But now the index contains nearly 34k indexed pages, and the Spider plugin is spending nearly 99% of time on the "stalled" status.`
+    - Keywords `the plural words are treated as completely different words, searching for one form cannot find the other form.`
+    - Pagination `15MB HTML page.`
+    - index `, we simply need somebody to run the spider on a fast machine to rebuild such an index.`
   - Connect to FOAFs: `This could dramatically improve performance on darknet` plus Option to see friends of a friend большая хорошая задача
   - Keepalive related stuff: я собираюсь закончить хранение топ блока в Keepalive в текущей итерации, но этот плагин один из очень важных, там еще много задач можно найти
 - Видео установки Freenet и FMS. win/linux
