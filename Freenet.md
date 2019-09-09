@@ -77,7 +77,9 @@ Options > switch to Advanced mode > HTTP Server > HTTPAccessControl and HTTPAllo
 2013 [Black Ice: The Law Enforcement Freenet](https://retro64xyz.gitlab.io/assets/pdf/blackice_project.pdf)
 
 ### Notes
-https://github.com/bdimych/freenet-re-downloader
+
+* USK@ZBX7ngb5oxdg8TnKkppGtlFOaxGR2vWuUigVsA95~Jo,-xwpLsNc7FvQkO5DnNg1ydv-d8ThoYglywc9WoIGohI,AQACAAE/stars/20/
+* https://github.com/bdimych/freenet-re-downloader
 
 ### Site
 - у меня не сработали сабмодули - просто скопировал папку в проект, заработало
