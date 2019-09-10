@@ -78,8 +78,9 @@ Options > switch to Advanced mode > HTTP Server > HTTPAccessControl and HTTPAllo
 
 ### Notes
 
-* USK@ZBX7ngb5oxdg8TnKkppGtlFOaxGR2vWuUigVsA95~Jo,-xwpLsNc7FvQkO5DnNg1ydv-d8ThoYglywc9WoIGohI,AQACAAE/stars/20/
-* https://github.com/bdimych/freenet-re-downloader
+* [fmsarchive](USK@kSloth~SrrdJfe8qoumuiY7tWSVOpQav7usAwMB7PqE,JJRmnrN1EoxLcwsmAEpVa~MkygHBs8orW4QEud9CCG4,AQACAAE/fmsarchive/2242/)
+* [Made of Stars](USK@ZBX7ngb5oxdg8TnKkppGtlFOaxGR2vWuUigVsA95~Jo,-xwpLsNc7FvQkO5DnNg1ydv-d8ThoYglywc9WoIGohI,AQACAAE/stars/20/)
+* [re-downloader](https://github.com/bdimych/freenet-re-downloader)
 
 ### Site
 - у меня не сработали сабмодули - просто скопировал папку в проект, заработало
