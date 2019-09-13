@@ -91,10 +91,10 @@ _Когда вносишь изменения в настройки есть в�
 * www
   * [Reddit Freenet](https://www.reddit.com/r/Freenet/)
 * Freenet
-  * [FMS archive](USK@kSloth~SrrdJfe8qoumuiY7tWSVOpQav7usAwMB7PqE,JJRmnrN1EoxLcwsmAEpVa~MkygHBs8orW4QEud9CCG4,AQACAAE/fmsarchive/2242/)
-  * [The Kitty's (Frost-Next)](USK@~kiTTy3Rc2kOhIRnJl1P13JXtZeJSqln76h7DC3AgGw,Ocr6A3ZSED6iBZJZrCd9jTtW5JuxkRP7S4NXL9XWBgg,AQACAAE/The_Kitty/12/)
-  * [Made of Stars](USK@ZBX7ngb5oxdg8TnKkppGtlFOaxGR2vWuUigVsA95~Jo,-xwpLsNc7FvQkO5DnNg1ydv-d8ThoYglywc9WoIGohI,AQACAAE/stars/20/)
-  * [Iconic](USK@gtRLh2CbbXM4dfF1cCQdcfh4-JPl~VOwMvIGMq5PWgM,sy~GC2dhDWWEboNc0GvdBj2WMmMNegaWm-XbfSQDYCA,AQACAAE/iconic/45/)
+  * [FMS archive](http://127.0.0.1:8888/USK@kSloth~SrrdJfe8qoumuiY7tWSVOpQav7usAwMB7PqE,JJRmnrN1EoxLcwsmAEpVa~MkygHBs8orW4QEud9CCG4,AQACAAE/fmsarchive/2242/)
+  * [The Kitty's (Frost-Next)](http://127.0.0.1:8888/USK@~kiTTy3Rc2kOhIRnJl1P13JXtZeJSqln76h7DC3AgGw,Ocr6A3ZSED6iBZJZrCd9jTtW5JuxkRP7S4NXL9XWBgg,AQACAAE/The_Kitty/12/)
+  * [Made of Stars](http://127.0.0.1:8888/USK@ZBX7ngb5oxdg8TnKkppGtlFOaxGR2vWuUigVsA95~Jo,-xwpLsNc7FvQkO5DnNg1ydv-d8ThoYglywc9WoIGohI,AQACAAE/stars/20/)
+  * [Iconic](http://127.0.0.1:8888/USK@gtRLh2CbbXM4dfF1cCQdcfh4-JPl~VOwMvIGMq5PWgM,sy~GC2dhDWWEboNc0GvdBj2WMmMNegaWm-XbfSQDYCA,AQACAAE/iconic/45/)
 
 ### WWW Site
 - у меня не сработали сабмодули - просто скопировал папку в проект, заработало
