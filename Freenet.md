@@ -3,6 +3,7 @@
   - манифест, data blocks 
   - устройство Freemail, FMS (обновляемый контент)
   - обзор структуры fred, [Diagram of most of the layers in Freenet](https://github.com/freenet/wiki/wiki/Development#layering-in-freenet)
+  - рассказать на Freenet/Wiki про Frost-Next
 - Не доделали:
   - Freemail: missing id in wot
 - Когда решали проблему загрузки большого файла, помимо свободного места на диске всплыл вопрос большого использования оперативной памяти - вероятно, метаданные блоков записываются в память - разобраться и лимитировать использование памяти, записывать на диск
