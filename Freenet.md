@@ -97,6 +97,10 @@ _Когда вносишь изменения в настройки есть в�
   * [Made of Stars](http://127.0.0.1:8888/USK@ZBX7ngb5oxdg8TnKkppGtlFOaxGR2vWuUigVsA95~Jo,-xwpLsNc7FvQkO5DnNg1ydv-d8ThoYglywc9WoIGohI,AQACAAE/stars/20/)
   * [Iconic](http://127.0.0.1:8888/USK@gtRLh2CbbXM4dfF1cCQdcfh4-JPl~VOwMvIGMq5PWgM,sy~GC2dhDWWEboNc0GvdBj2WMmMNegaWm-XbfSQDYCA,AQACAAE/iconic/45/)
 
+### Projects
+
+- [FreenetKnowledge](http://127.0.0.1:8888/SSK@GIKS2gnDuFfB6ef1FwLQ9Bx8w9tK8xWCsglcpkleq~g,YCjodnwJJGvRfDX~MYArSwg-c5G8X3b1IhUmaTgncY4,AQACAAE/FreenetKnowledge%2D3/) [git](https://github.com/provirus/tinyapps/tree/master/FreenetKnowledge) Spring, Apache Lucene, H2. "crawls the freesites and FMS to retrieve all the possible urls"
+
 ### WWW Site
 - у меня не сработали сабмодули - просто скопировал папку в проект, заработало
 - для запуска нужно перейти в virtualenv
