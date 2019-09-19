@@ -47,6 +47,7 @@
     - Варианты языковых конструкций, проблемы
     - в Spring
     - какие методы для управления работы потоков (wait, notify[All]; waitSet and blockeadSet)
+    - wait vs sleep
 - Дженерики
     ```
     public class B {
