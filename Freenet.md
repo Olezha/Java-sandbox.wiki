@@ -112,3 +112,18 @@ _Когда вносишь изменения в настройки есть в�
 ### WWW Site
 - у меня не сработали сабмодули - просто скопировал папку в проект, заработало
 - для запуска нужно перейти в virtualenv
+
+### Stats
+```
+sudo docker run -d --name frn0 ubuntu
+sudo docker ps
+sudo docker exec -it frn0 /bin/bash
+
+apt-get install elinks
+useradd -ms /bin/bash me
+su - me
+
+docker stop frn0
+docker commit frn0 frn
+sudo docker run -p 8887:8888 -td frn
+```
