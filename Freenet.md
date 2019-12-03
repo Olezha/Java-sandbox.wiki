@@ -104,6 +104,7 @@ _Когда вносишь изменения в настройки есть в�
   * [Made of Stars](http://127.0.0.1:8888/USK@ZBX7ngb5oxdg8TnKkppGtlFOaxGR2vWuUigVsA95~Jo,-xwpLsNc7FvQkO5DnNg1ydv-d8ThoYglywc9WoIGohI,AQACAAE/stars/20/)
   * [Iconic](http://127.0.0.1:8888/USK@gtRLh2CbbXM4dfF1cCQdcfh4-JPl~VOwMvIGMq5PWgM,sy~GC2dhDWWEboNc0GvdBj2WMmMNegaWm-XbfSQDYCA,AQACAAE/iconic/45/)
   * [Re-Encoding Movies for Freenet](http://127.0.0.1:8888/USK@RsCOxVA3nT6bv8eJR5GstZo6mmrjFdRjlKQCgb-tKkc,HlLlhsONQmU2BGqtKijGZxI3-PvBPrX0awny3WnrfrA,AQACAAE/movie%2Dre%2Dencoding/11/)
+  * [What is Bitcoin? - We Use Coins](http://localhost:8888/SSK@1qnpp4wph0QA35XvH4DRgJYVPlMD6wsxWNYpRBhw-yo,cVeHRswd006aNDx8xg6sP-qMdinXC6uTrpwfvSqFKkY,AQACAAE/weusecoins-3/index.html)
 
 ### Projects
 
