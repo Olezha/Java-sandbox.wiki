@@ -105,6 +105,7 @@ _Когда вносишь изменения в настройки есть в�
   * [Iconic](http://127.0.0.1:8888/USK@gtRLh2CbbXM4dfF1cCQdcfh4-JPl~VOwMvIGMq5PWgM,sy~GC2dhDWWEboNc0GvdBj2WMmMNegaWm-XbfSQDYCA,AQACAAE/iconic/45/)
   * [Re-Encoding Movies for Freenet](http://127.0.0.1:8888/USK@RsCOxVA3nT6bv8eJR5GstZo6mmrjFdRjlKQCgb-tKkc,HlLlhsONQmU2BGqtKijGZxI3-PvBPrX0awny3WnrfrA,AQACAAE/movie%2Dre%2Dencoding/11/)
   * [What is Bitcoin? - We Use Coins](http://localhost:8888/SSK@1qnpp4wph0QA35XvH4DRgJYVPlMD6wsxWNYpRBhw-yo,cVeHRswd006aNDx8xg6sP-qMdinXC6uTrpwfvSqFKkY,AQACAAE/weusecoins-3/index.html)
+  * [VeraCrypt](http://localhost:8888/freenet:SSK@hxUO9naR16IO6v0ZTrxiGdP27qE4zox~dhYggftHhiA,sxVbu3fUkOY2LNfV3touZc74ItTHqUPYwcEK8jN-jB8,AQACAAE/---%20VeraCrypt%20----3/)
 
 ### Projects
 
