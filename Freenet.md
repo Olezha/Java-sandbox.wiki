@@ -129,3 +129,11 @@ docker stop frn0
 docker commit frn0 frn
 sudo docker run -p 8887:8888 -td frn
 ```
+```
+sudo docker ps
+sudo docker system prune -a
+sudo docker stop hopeful_thompson
+sudo docker commit hopeful_thompson frn3
+sudo docker run -d frn3
+sudo docker exec -it hopeful_frn3 /bin/bash
+```
