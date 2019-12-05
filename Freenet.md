@@ -134,6 +134,6 @@ sudo docker ps
 sudo docker system prune -a
 sudo docker stop hopeful_thompson
 sudo docker commit hopeful_thompson frn3
-sudo docker run -d frn3
-sudo docker exec -it hopeful_frn3 /bin/bash
+sudo docker run -td frn3
+sudo docker exec -it angry_gauss /bin/bash
 ```
