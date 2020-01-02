@@ -1,3 +1,6 @@
+### Tunnels
+[Pisces and X-Vine: Tunnels and better routing on darknet?](https://devl.freenetproject.narkive.com/7BqquQKL/freenet-dev-pisces-and-x-vine-tunnels-and-better-routing-on-darknet), [X-Vine: Secure and Pseudonymous Routing Using Social Networks](https://nikita.ca/papers/x-vine-ndss12.pdf)
+
 ### main directions of development
 - Скорость загрузки
   - Проверить есть ли расброс по скорости на разніх блоках
