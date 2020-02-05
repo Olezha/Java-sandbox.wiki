@@ -126,3 +126,8 @@ where facid = 1`
 - Написать equals
 - Программка поиска по дереву
 - Написать строку наоборот
+
+***
+
+- [Most Common Interview Questions](https://www.themuse.com/advice/interview-questions-and-answers)
+- [Top Programming Interview Questions](https://hackr.io/blog/programming-interview-questions)
