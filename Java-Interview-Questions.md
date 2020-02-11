@@ -1,7 +1,10 @@
+- Що ви зробили цікавого в минулих проектах, за яку частину відповідали і яких результатів досягли? (в подальшому розвинути тему та питання стосовно вибору рішень та альтернатив)
+
+***
+
 - ООП: что такое полиморфизм, почему запрещено множественное наследование (Diamond inheritance problem)
 - Написать программку, которая принимает строку и возвращает эту строку в инвертированном виде [codeshare.io](http://codeshare.io)
-    - Immutable
-    - Строковый пул
+- Пошук найдовшої підстроки без повторюваних символів
 - GC, memory
 - Тип данных для денег, в чем проблема
 - Collections API
@@ -18,13 +21,15 @@
     |       └── Queue
     |           └── ArrayDeque
     └────────── Map
+      PriorityQueue
+      Stack
     ```
     - ArrayList VS LinkedList
         - ArrayList capacity, loadfactor
     - HashMap VS TreeMap, Hotspot JVM Set
+        - Проблема HashMap
     - Написать поиск по красно-черному дереву
     - Другие коллекции
-    - final Map()
     - Map key null, same key
 - equals & hashcode
     - Default implementations in Hotspot Object, `jvm -XX:hashCode=n (n = 0 .. 5)`
@@ -43,44 +48,20 @@
         └── InterruptedException
     ```
     - try-finally, try-with-resources
+    - Як обробляти в реальному web проекті?
 - Multithreading
     - Варианты языковых конструкций, проблемы
     - в Spring
     - какие методы для управления работы потоков (wait, notify[All]; waitSet and blockeadSet)
     - wait vs sleep
-- Дженерики
-    ```
-    public class B {
-        public static <T> T foo() {
-            try {
-                return (T) new Integer(42);
-            } catch (ClassCastException e) {
-                return (T) null;
-            }
-        }
-        
-        public static void main(String[] args) {
-            System.out.println(B.<String>foo());
-        }
-    }
-    ```
 - Что такое хороший код
+    - DRY, WET
+    - SOLID
 ***
 
 - написать самый простой синглтон
-    - что такое prototype
-
-***
-
-- Frontend
-    - какие технологии для чего предназначены
-    - сколько колонок у bootstrap, как сделать верстку в 5 колонок
-    - как устроен frontend проект, ну тот, что не backend
-
-***
-
-- Markdown
-- Continuous Integration
+    - а потокобезпечний
+- что такое prototype
 
 ***
 
@@ -120,12 +101,6 @@ where facid = 1`
 
 - Hibernate : Setting the parameters for multi-variable search `just set all the parameter values to your example object(s) (null values are ignored, so anything that is null will not be included in generated SQL)`
 - Spring Data: How to add custom method
-
-***
-
-- Написать equals
-- Программка поиска по дереву
-- Написать строку наоборот
 
 ***
 
