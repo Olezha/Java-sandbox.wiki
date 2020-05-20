@@ -101,6 +101,7 @@ _Когда вносишь изменения в настройки есть в�
 
 * www
   * [Reddit Freenet](https://www.reddit.com/r/Freenet/)
+  * [Hacking TOR & Freenet - CyberCamp 2017 (youtube)](https://www.youtube.com/watch?v=shdmRQ97Pgg)
 * Freenet
   * [FMS archive](http://127.0.0.1:8888/USK@kSloth~SrrdJfe8qoumuiY7tWSVOpQav7usAwMB7PqE,JJRmnrN1EoxLcwsmAEpVa~MkygHBs8orW4QEud9CCG4,AQACAAE/fmsarchive/2242/)
   * [The Kitty's (Frost-Next)](http://127.0.0.1:8888/USK@~kiTTy3Rc2kOhIRnJl1P13JXtZeJSqln76h7DC3AgGw,Ocr6A3ZSED6iBZJZrCd9jTtW5JuxkRP7S4NXL9XWBgg,AQACAAE/The_Kitty/12/)
