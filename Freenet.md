@@ -49,6 +49,20 @@ fproxy.bindTo=0.0.0.0
 fproxy.allowedHostsFullAccess=*
 ```
 
+### FMS
+```
+dpkg --print-architecture
+> amd64
+cd ../fms-linux-amd64-bin-0.3.82/
+./fms
+> ./fms: error while loading shared libraries: libfreeimage.so.3: cannot open shared object file: No such file or directory
+apt-cache search libfreeimage
+> libfreeimage3 - Support library for graphics image formats (library)
+sudo apt-get install libfreeimage3
+./fms
+> FMS has been started.
+```
+
 ### FMS from sources
 ```
 sudo apt-get install cmake
