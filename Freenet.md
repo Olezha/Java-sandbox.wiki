@@ -133,6 +133,14 @@ _Когда вносишь изменения в настройки есть в�
 - у меня не сработали сабмодули - просто скопировал папку в проект, заработало
 - для запуска нужно перейти в virtualenv
 
+#####
+```
+E: Unable to locate package python-pip
+E: Package 'python-virtualenv' has no installation candidate
+```
+
+```sudo apt-get install python3-pip python3-virtualenv```
+
 ### Stats
 ```
 sudo docker run -d --name frn0 ubuntu
