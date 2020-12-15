@@ -27,3 +27,6 @@ SELECT * FROM Inventory WHERE quantity > 152;
 GO
 ```
 ```QUIT```
+```
+sudo docker stop mssql1
+```
