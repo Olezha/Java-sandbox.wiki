@@ -12,12 +12,12 @@ sudo docker exec -it mssql1 "bash"
 /opt/mssql-tools/bin/sqlcmd -S localhost -U SA -P "Qwertyu8"
 ```
 ```
-CREATE DATABASE TestDB
+CREATE DATABASE Vote
 SELECT Name from sys.Databases
 GO
 ```
 ```
-USE TestDB
+USE Vote
 CREATE TABLE Inventory (id INT, name NVARCHAR(50), quantity INT)
 INSERT INTO Inventory VALUES (1, 'banana', 150); INSERT INTO Inventory VALUES (2, 'orange', 154);
 GO
