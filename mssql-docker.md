@@ -30,3 +30,7 @@ GO
 ```
 sudo docker stop mssql1
 ```
+```
+sudo docker start mssql1
+sudo docker exec -it mssql1 bash
+```
