@@ -163,3 +163,16 @@ sudo docker commit hopeful_thompson frn3
 sudo docker run -td frn3
 sudo docker exec -it angry_gauss /bin/bash
 ```
+
+# File not in archive: can't find file
+
+Re-inserting will never fix an error of "File not in archive" in my experience. The problem is not a dead key. If the key is dead, the error will be something like "Data not found".  
+Anytime you see "file not in archive", the way you troubleshoot that is to install the "Key Utility Suite" if you don't have it already, it's a standard freenet plug-in. Then paste the key into file explorer, and note the file name.  
+Nine times out of ten, what I see comparing the file name of the key with the file name shown in key explorer is a mismatch of file names, and in fact that's what I see in this case. (I haven't figured out the other 1 in 10 completely but I think it's got something to do with unicode characters).  
+Indeed this is one of the 9 of 10 where the file name in the key doesn't match the file name shown in key explorer, so to fix the problem, you have to make them match somehow. The easiest way without doing any inserting is to paste the key into a text editor, change the file name so it matches the file name in key explorer, then copy and paste the edited key, and it should work.  
+What I haven't figured out is how these mismatches occur in the first place, or how to prevent them, because it's never happened to me. People must be doing something very strange to get a key with a different file name than the one they inserted, but I have no idea what.  
+The file name in the key has a space in it: The.Pruitt-Igoe.Myth preview.jpg  
+The actual file name that was inserted, doesn't have a space in it, how does the underscore in this file that was inserted, get changed to a space in the key you posted? I don't understand it. This is the file name as inserted, according to key explorer.  
+The.Pruitt-Igoe.Myth_preview.jpg  
+If you use that file name at the end of your key, it should work.  
+[FMS post](forumviewthread.htm?messageuuid=4E8B04F8-46CB-4545-82D7-58796C52F78D@dDJvFi1CXyDla3yaCni0mEnVsNvRsUZOwJGcQINZjc#4E8B04F8-46CB-4545-82D7-58796C52F78D@dDJvFi1CXyDla3yaCni0mEnVsNvRsUZOwJGcQINZjc)
